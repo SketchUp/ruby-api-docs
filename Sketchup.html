@@ -2570,11 +2570,6 @@
     
 <p>Returns the ExtensionsManager where you can find all registered SketchupExtension objects.</p>
 
-<p>#Sketchup.extensionextension.loaded?“</p>
-
-<pre class="code"><code class="">}
-</code></pre>
-
 
   </div>
 </div>
@@ -2584,9 +2579,11 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-      <pre class="example code"><code>extensions = Sketchup.extensions
-extensions.each{ |extension|
-  puts &quot;The next extension is named: #{extension.name} and its loaded? state is:</code></pre>
+      <pre class="example code"><code><span class='id identifier rubyid_extensions'>extensions</span> <span class='op'>=</span> <span class='const'><span class='object_link'><a href="" title="Sketchup (module)">Sketchup</a></span></span><span class='period'>.</span><span class='id identifier rubyid_extensions'>extensions</span>
+<span class='id identifier rubyid_extensions'>extensions</span><span class='period'>.</span><span class='id identifier rubyid_each'>each</span><span class='lbrace'>{</span> <span class='op'>|</span><span class='id identifier rubyid_extension'>extension</span><span class='op'>|</span>
+  <span class='id identifier rubyid_puts'>puts</span> <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>The next extension is named: </span><span class='embexpr_beg'>#{</span><span class='id identifier rubyid_extension'>extension</span><span class='period'>.</span><span class='id identifier rubyid_name'>name</span><span class='embexpr_end'>}</span><span class='tstring_content'> and its loaded? state </span><span class='tstring_end'>&quot;</span></span> \
+    <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>is: </span><span class='embexpr_beg'>#{</span><span class='id identifier rubyid_extension'>extension</span><span class='period'>.</span><span class='id identifier rubyid_loaded?'>loaded?</span><span class='embexpr_end'>}</span><span class='tstring_end'>&quot;</span></span>
+<span class='rbrace'>}</span></code></pre>
     
   </div>
 

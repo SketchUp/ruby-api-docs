@@ -4023,11 +4023,6 @@ model.commit_operation
 
 <p>The <span class='object_link'><a href="#crs_location=-instance_method" title="Sketchup::Model#crs_location= (method)">#crs_location=</a></span> method sets the CRS Location for model.</p>
 
-<p>“HC1G000ZHC400000000000WXA90PP4T133YR4DRF7P4S97764G4R57EX4TK3312DPHRS19GVS5Q6PBS29DVB4V69SS5B4BC448M1XF7S1W2EQGCZT11KVN43T11T39TYF99C8PRFTTDS87KW7D5RA2M9T20PBQNWXYYZEZ9KNHNVFP83WZ8ZTYDXDRTNCN4R92FJV19AY3HPHBHKYJATEYMJ74DW6K9S4VN3HK7PJ8R5DQM0H5GYHCT2RXRPTVGPMYB2DBAW1TV7YPR837XK42BVNGNZQK0SHW91JCD3QB0BB8ZHT5EPQQQYJTZZ3HATDD78N7CS6B5DXJXQGMFMYKXCXAXYX1W7BYVZFD31ZQVYEV4ZDMKBQKRE7YEZZD5JMH9PQWQGJK1T9J2E3EJBE5YBVHJ8BJRFH23F2A48Q1WJE27TVA9H5282641E3BFF3YZKME5HKVQY8KVFQTCPT76X3CYA3TXZNKHFEMQYYQCQPAX7TYTHAMGMA9194Z32PG2ARA00HRMT4EFAT085H4C7NW3GT8W76V06T0Q3758QFG6SN0KQ1HJT74027809ENH42TTWD0W9JN5WMA3ZWEW9R0F468BND87ZABKGBZNWCD6J6Y670CN8985W9BSR8ZB2BATYX2S28GEBBAAVN9NXX7JKYXQBP79TN6WN1BKKA6X8ABHEBPGBT1PX3AMQR3BXN2XDZBEH920B8VY6A5PXQB4GVT5QV8PQHEAH9QRJMWPA73A5C89C3DD40ZR0MGDFFFCB0C000”</p>
-
-<pre class="code"><code class=""><span class='id identifier rubyid_model'>model</span><span class='period'>.</span><span class='id identifier rubyid_crs_location'>crs_location</span> <span class='op'>=</span> <span class='id identifier rubyid_crs_location'>crs_location</span>
-</code></pre>
-
 
   </div>
 </div>
@@ -4037,13 +4032,24 @@ model.commit_operation
     <h4 class="tag_title">Examples:</h4>
     
       
-      <pre class="example code"><code>model = Sketchup.active_model
-crs_location = Sketchup::CRSLocation.new
-crs_location.name = &quot;EPSG:27700&quot;
-crs_location.eastings = 505050
-crs_location.northings = 181818
-crs_location.height = 29
-crs_location.tgl_id =</code></pre>
+      <pre class="example code"><code><span class='id identifier rubyid_model'>model</span> <span class='op'>=</span> <span class='const'><span class='object_link'><a href="../Sketchup.html" title="Sketchup (module)">Sketchup</a></span></span><span class='period'>.</span><span class='id identifier rubyid_active_model'><span class='object_link'><a href="../Sketchup.html#active_model-class_method" title="Sketchup.active_model (method)">active_model</a></span></span>
+<span class='id identifier rubyid_crs_location'>crs_location</span> <span class='op'>=</span> <span class='const'><span class='object_link'><a href="../Sketchup.html" title="Sketchup (module)">Sketchup</a></span></span><span class='op'>::</span><span class='const'><span class='object_link'><a href="CRSLocation.html" title="Sketchup::CRSLocation (class)">CRSLocation</a></span></span><span class='period'>.</span><span class='id identifier rubyid_new'><span class='object_link'><a href="CRSLocation.html#initialize-instance_method" title="Sketchup::CRSLocation#initialize (method)">new</a></span></span>
+<span class='id identifier rubyid_crs_location'>crs_location</span><span class='period'>.</span><span class='id identifier rubyid_name'>name</span> <span class='op'>=</span> <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>EPSG:27700</span><span class='tstring_end'>&quot;</span></span>
+<span class='id identifier rubyid_crs_location'>crs_location</span><span class='period'>.</span><span class='id identifier rubyid_eastings'>eastings</span> <span class='op'>=</span> <span class='int'>505050</span>
+<span class='id identifier rubyid_crs_location'>crs_location</span><span class='period'>.</span><span class='id identifier rubyid_northings'>northings</span> <span class='op'>=</span> <span class='int'>181818</span>
+<span class='id identifier rubyid_crs_location'>crs_location</span><span class='period'>.</span><span class='id identifier rubyid_height'>height</span> <span class='op'>=</span> <span class='int'>29</span>
+<span class='id identifier rubyid_crs_location'>crs_location</span><span class='period'>.</span><span class='id identifier rubyid_tgl_id'>tgl_id</span> <span class='op'>=</span>
+  <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>HC1G000ZHC400000000000WXA90PP4T133YR4DRF7P4S97764G4R57EX4TK3312DPHRS19GVS5Q6PBS29DVB4V</span><span class='tstring_end'>&quot;</span></span> \
+  <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>69SS5B4BC448M1XF7S1W2EQGCZT11KVN43T11T39TYF99C8PRFTTDS87KW7D5RA2M9T20PBQNWXYYZEZ9KNHNV</span><span class='tstring_end'>&quot;</span></span> \
+  <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>FP83WZ8ZTYDXDRTNCN4R92FJV19AY3HPHBHKYJATEYMJ74DW6K9S4VN3HK7PJ8R5DQM0H5GYHCT2RXRPTVGPMY</span><span class='tstring_end'>&quot;</span></span> \
+  <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>B2DBAW1TV7YPR837XK42BVNGNZQK0SHW91JCD3QB0BB8ZHT5EPQQQYJTZZ3HATDD78N7CS6B5DXJXQGMFMYKXC</span><span class='tstring_end'>&quot;</span></span> \
+  <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>XAXYX1W7BYVZFD31ZQVYEV4ZDMKBQKRE7YEZZD5JMH9PQWQGJK1T9J2E3EJBE5YBVHJ8BJRFH23F2A48Q1WJE2</span><span class='tstring_end'>&quot;</span></span> \
+  <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>7TVA9H5282641E3BFF3YZKME5HKVQY8KVFQTCPT76X3CYA3TXZNKHFEMQYYQCQPAX7TYTHAMGMA9194Z32PG2A</span><span class='tstring_end'>&quot;</span></span> \
+  <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>RA00HRMT4EFAT085H4C7NW3GT8W76V06T0Q3758QFG6SN0KQ1HJT74027809ENH42TTWD0W9JN5WMA3ZWEW9R0</span><span class='tstring_end'>&quot;</span></span> \
+  <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>F468BND87ZABKGBZNWCD6J6Y670CN8985W9BSR8ZB2BATYX2S28GEBBAAVN9NXX7JKYXQBP79TN6WN1BKKA6X8</span><span class='tstring_end'>&quot;</span></span> \
+  <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>ABHEBPGBT1PX3AMQR3BXN2XDZBEH920B8VY6A5PXQB4GVT5QV8PQHEAH9QRJMWPA73A5C89C3DD40ZR0MGDFFF</span><span class='tstring_end'>&quot;</span></span> \
+  <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>CB0C000</span><span class='tstring_end'>&quot;</span></span>
+<span class='id identifier rubyid_model'>model</span><span class='period'>.</span><span class='id identifier rubyid_crs_location'>crs_location</span> <span class='op'>=</span> <span class='id identifier rubyid_crs_location'>crs_location</span></code></pre>
     
       
       <pre class="example code"><code><span class='id identifier rubyid_model'>model</span> <span class='op'>=</span> <span class='const'><span class='object_link'><a href="../Sketchup.html" title="Sketchup (module)">Sketchup</a></span></span><span class='period'>.</span><span class='id identifier rubyid_active_model'><span class='object_link'><a href="../Sketchup.html#active_model-class_method" title="Sketchup.active_model (method)">active_model</a></span></span>
