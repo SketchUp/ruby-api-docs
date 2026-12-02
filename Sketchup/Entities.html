@@ -3619,7 +3619,14 @@
   <div class="note notetag">
     <strong>Note:</strong>
     <div class='inline'>
-<p>When using the edge array or curve overload this method will return <code>nil</code> and abort any</p>
+<p>When using the edge array or curve overload this method will return <code>nil</code> and abort any open operation if:</p>
+<ul><li>
+<p>The edges do not form a closed loop</p>
+</li><li>
+<p>The edges are not planar</p>
+</li></ul>
+
+<p>In these cases use <tt>$!</tt> to check for an error message if the face creation fails.</p>
 </div>
   </div>
 
@@ -3634,13 +3641,6 @@
 </code></pre>
 
 <p>For the last form that takes a Curve, the curve must be closed - like a circle.</p>
-
-<p>open operation if:</p>
-
-<pre class="code"><code class="">- The edges do not form a closed loop
-- The edges are not planar
-In these cases use +$!+ to check for an error message if the face creation fails.
-</code></pre>
 
 
   </div>
@@ -5356,6 +5356,14 @@ In these cases use +$!+ to check for an error message if the face creation fails
         <div class="docstring">
   <div class="discussion">
     
+  <div class="note notetag">
+    <strong>Note:</strong>
+    <div class='inline'>
+<p>The instance path is relative to the <span class='object_link'><a href="" title="Sketchup::Entities (class)">Sketchup::Entities</a></span> being added to, so it must start within that drawing context. A path that starts higher up the hierarchy, such as one that also includes the group or component instance owning these entities, raises an <code>ArgumentError</code>.</p>
+</div>
+  </div>
+
+
 
   </div>
 </div>
